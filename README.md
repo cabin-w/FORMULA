@@ -124,38 +124,6 @@ npm run build      # 生成 dist/：45 个文件，约 3 MB，包含脚本/样�
 
 两个模式（FORMULA + Oval）的 3D 比赛现在共用一套**无逻辑、天马行空的赛博朋克大都会**：`js/three/cyber-city.js` 生成暗紫星空 / 星点 / 带环巨月、紫蓝雾、青蓝与洋红双色主光、霓虹网格地面、全息招牌、空中车流，以及 20 个低多边形巨构。FORMULA 的赛道、物理、AI 与规则完全没改，只把原乡间地形、湖、树和远山从可见场景中隐藏（仍在场景图里供测试读取）；Oval 也撤掉了之前的摩天轮 / 水塔 / 气球 / 围场等乡间布置。两边不再有重复的普通高楼海：普通塔由 228 栋降到 F1 的 54 栋 / Oval 的 46 栋，并轮换阶梯塔、双塔连桥、塔楼宝塔三种轮廓。
 
-**20 个巨构（两种模式都会全部生成）**
-
-1. **Cathedral of Aether 圣光大教堂** — 八角巨塔、飞扶壁、会缓慢转动的巨型玫瑰窗与金色尖顶。
-2. **Titan Ribcage 泰坦之骨** — 十根漂浮的象牙色肋骨、发光脊髓与带发光眼窝的巨兽头骨。
-3. **Orbital Tether 轨道天梯** — 约 1 km 高的通天针塔、发光核心束、8 道环与六条斜拉索。
-4. **Ascension Chain 升天环链** — 八道递增的悬浮光环套在光柱外，四个侧塔环绕。
-5. **Oculus 天穹之眼** — 悬浮在空中的 52 m 半径巨眼，有青色虹膜、竖瞳、悬浮晶片与轨道环。
-6. **World Tree 光之世界树** — 364 m 的巨型机械生命树：发光树冠、14 根伸出的枝条与螺旋树干灯环。
-7. **Aurora Gates 极光双门** — 两座 270 m 单扇巨门、空中连桥、门顶全息匾与三对脚下灯柱。
-8. **Eclipse 蚀日** — 黑色太阳圆盘、三道日冕环、28 条放射光芒与下方三重悬浮环。
-9. **Hive Arcology 蜂巢方舟** — 五个高低不同的八边柱舱、连接桥、环带与中央悬浮核心。
-10. **Hand of Aether 苍穹之手** — 悬空的岩石巨手托举太阳、指节发光，周围 12 根光芒。
-11. **Blade of the Gods 神之刃** — 272 m 竖立神剑、宽刃尖锋、三道光环与符文中线。
-12. **Eternal Clock 永恒星钟** — 会转动的星盘：三层齿轮、24 枚轮齿、12 颗时标与两根指针。
-13. **Tesseract Oracle 四维神谕** — 双层嵌套的线框四维立方体，两个立方体沿不同轴缓慢旋转。
-14. **Sky Island 浮空圣岛** — 三座悬空岩岛、倒悬岩锥、环带、圣树与青色光瀑。
-15. **Orbital Lens 恒星透镜** — 三道同心巨环、20 根辐条与中央光核组成的 215 m 悬浮玫瑰窗。
-16. **Babel Crown 巴别王冠** — 逐层外扩的倒置阶梯冠冕、八根支撑光索与中央金色日轮。
-17. **Spiral Stair 螺旋天梯** — 78 级围绕发光中轴盘旋而上的巨型楼梯，顶端有光球与环。
-18. **Colossus 巨像守望者** — 4.15 倍放大的带翼守护者，约 304 m 高的巨像悬浮于城缘，配巨型光环。
-19. **Sky Serpent 苍穹光蛇** — 38 段青 / 粉交替的光之蛇身盘旋而上，带长角、发光头眼并整体缓慢旋转。
-20. **Crystal Chandelier 星晶吊灯** — 三层吊环、32 个悬垂晶柱与中心金核组成的浮空星晶吊灯，缓慢转动。
-
-两座内场中央还各有一个 **AURORA SANCTUM 巨构圣所**：9 层巨型阶梯金字塔、38 m 高的青色圣门、双守卫巨像、35 层霓虹檐线、尖顶水晶，以及三圈悬空光环和轨道棱镜。它位于赛道几何之外的内场中央，绕场驾驶时从各个弯角都能看到。
-
-**放得到处都是，而且不挡比赛**
-
-- 20 个巨构按赛道外圈约每 18° 一个排布，半径从 60 m 到 230 m、高度从约 100 m 到 1 km；落位前要求整座结构预留圆半径加 42 m 的赛道净空，互相之间也做占地检查。普通塔改用**四角 + 中点**的八点足迹完整取样，只有整栋楼离中心线都超过 42 m 才允许生成，因此不会再出现“楼进了赛道”。广告牌也按矩形足迹反复外推，只有带 16 m 余量才落位；F1 中央圣所的台阶和灯柱会逐项检查，不够净空就跳过。实测最小普通塔净空：F1 `44.1 m`、Oval `42.9 m`。
-- 视觉上把巨构放在贴近赛道的可见留白中：圣所和光环在内场中心；双门、蚀日、时钟、光蛇等直接高出近侧看台上方；F1 的起始直道和大部分弯角都能看到至少两三个不同巨构，Oval 的发卡弯、顶直道与屏幕截图同样直接可见。全息招牌改为避开赛道的安全位置，不再出现挡在直道上的巨大广告板。
-- 场面密度：30 / 34 辆霓虹飞车沿椭圆高度层绕场飞行（F1 / Oval），15 块全息招牌和 F1 的 54 栋 / Oval 的 46 栋普通塔保留远近层次。两种模式共用同一套城市生成器，都约 60 fps；场景构建约 40–90 ms，20 座巨构只在初始化和比赛时生成一次。Oval 单帧主视角约 **393 draw calls / 16.2 万三角形**，F1 约 **323 / 12.2 万**；`ThreeRenderer` 仍把 `simDt` 传给 `world.updateScenery(dt)`，暂停 / 结算时所有旋转、飞行和光环冻结。
-- **没有引入外部模型 / 贴图文件**：调研过 CC0 的 [Kenney Nature Kit](https://kenney.nl/assets/nature-kit)、[Kenney City Kit – Commercial](https://kenney.nl/assets/city-kit-commercial) 和 [free-low-poly-models](https://github.com/mintdotgg/free-low-poly-models)（Kenney / Quaternius 的 272 个 CC0 模型），但为了保持零外部请求、统一低多边形风格与可无限改写的程序化场景，最终全部用代码生成。所有机关同样为原创参数化几何，纯属无逻辑的赛博神圣景观。
-
 ## 公路模式路肩手感
 
 FORMULA 的路肩不再被当作半个出界惩罚区。`PHYS.SURFACE.kerb` 调整为：抓地 **0.985**（原 0.92、赛道为 1.0）、阻力 **0.14 m/s²**（原 0.7）、镜头震动强度 **0.30**（原 1.0，约降到 30%）。两秒 70 m/s 的全油门直线对比中，路肩相对路面只损失约 0.2 m/s，而缓冲区约损失 1.8 m/s、草地约损失 10 m/s；缓冲区、砂石和草地的原有惩罚没有改。路肩仍保留很轻的阻力与震动，给车手一点压路肩反馈，但不会带来明显减速或强烈抖动。`js/config.js` 是这一轮唯一为路肩改动的 FORMULA 物理数据；`js/physics.js` 仍原样读取路面参数。无头测试里加入了对应数值与实测断言。
@@ -293,55 +261,6 @@ scripts/serve.mjs        零依赖本地静态服务器；应用代码改为 no-
 docs/screenshots/        3D、Oval 菜单/倾斜弯道/结算截图
 ```
 
-### 两种模式的边界与复用
-
-- **FORMULA 专属逻辑未改**：现有 `Track`、`Race`、`AIDriver`、`stepVehicle / stepAiVehicle`、`resolveCarCollisions`、DRS、轮胎、辅助与 8 车规则都保留；原测试的 25 + 92 项断言不作放宽。
-- **Oval 专属逻辑**：`OvalTrack`、`OvalRace`、`OvalAIDriver` 与 `OvalWorldBuilder` 是独立类，不导入 FORMULA 的 `Track / Race / ai.js`。`OvalRace` 有自己的固定步长、车道辅助、尾流能量、抽头、侧风、碰撞和排行。
-- **共享层**：`createCar` 的车手颜色/车队/编号数据、`gearInfo` 挡位、`RaceCarView` 几何动画、`ChaseCamera`、`TriBuilder`、字体、HUD 结构与 CSS、`InputManager` 的键盘/触屏/GAMEPAD 事件、`SoundManager`、`storage.js` 校验框架。共享层的新增能力全部是可选的，不传新参数时走原 F1 分支。
-- **模式切换**：`main.activeMode` 只会在菜单中由入口按钮改变；两个菜单的 `#ovalEntryBtn` / `#formulaEntryBtn` 都是右上角 `.topbar-right` 的最后一个 `.mode-switch`，同一位置互相切换。`startRace` 与 `startOvalRace` 分别创建 8 车 `Race` / 12 车 `OvalRace` 并各自 `renderer.setMode(...)`、`ui.setMode(...)`。退出 Oval 比赛回到 Oval 菜单；点击 FORMULA 按钮返回 F1 菜单；刷新后默认仍从 F1 菜单进入。
-- **画布**：`#threeCanvas` 与懒创建的 `#ovalCanvas` 各绑定一个 `ThreeRenderer`（各自独立的 scene/camera/WebGLRenderer/车辆视图），不会互相清除或覆盖 geometry。FORMULA 菜单用原 `#gameCanvas` 2D 插画；Oval 菜单用纯 CSS 的暮色椭圆图案，不启动比赛 WebGL。
-
-### 修改和新增的文件清单（本轮 Oval Racing）
-
-**新增**
-
-- `js/oval/config.js` — Aurora Speedway 名称、24° 倾角、12 位车手/8 支车队、5/8/12 圈三档。
-- `js/oval/track.js` — 2.35 km 椭圆中心线、曲率/平滑倾角/内缘外缘高度/速度极限/表面信息。
-- `js/oval/ai.js` — AI 车道评分、寻找尾流、车队协作、Slingshot 请求与节流控制。
-- `js/oval/race.js` — Oval 规则引擎与所有 Oval 专属状态和事件。
-- `js/three/oval-world.js` — Aurora Speedway 3D 赛道结构：倾斜路面、护栏/围网、直道与弯道看台、维修区、灯杆、广告牌、记分塔与发车门架；场景装饰改用共享 `cyber-city.js`。
-- `js/three/cyber-city.js` — 新增双模式共用的 CYBER AURORA 夜景生成器：网格地面、普通楼群（F1 54 栋 / Oval 46 栋）、15 块全息招牌、空中飞车、双模式中央圣所与 20 个互不重复的巨构；含足迹净空校验、霓虹实例化与动态更新。
-- `docs/screenshots/oval-entry.png`、`oval-menu.png`、`oval-race.png`、`oval-results.png` — Oval 截图。
-
-**修改**
-
-- `index.html` — 增加 `#ovalCanvas`、Oval 菜单入口与独立菜单、Oval HUD 的 DRAFT 卡、
-  可动态更新的排名/小地图字段，以及 Shift 的操作说明。
-- `css/style.css` — Oval 菜单版式、Oval 入口卡、HUD 的 Oval 模式、12 车结算紧凑版式。
-- `js/input.js` — 仅增加 ShiftLeft/ShiftRight 的 `onSlingshot` 回调与 DRIVE_KEYS 条目；
-  F1 的 A/D、Space、触屏与 Gamepad 逻辑不变。
-- `js/main.js` — 创建 `OvalTrack`、菜单切换、`startOvalRace`、`onSlingshotPressed`、
-  Oval 事件声音分派、独立记录写入、`renderer.setMode / ui.setMode` 与测试调试入口。
-- `js/ui.js` — 精简 Oval 菜单、配置同步、Oval HUD 与 12 行计时塔、Oval 事件文案、暂停提示、
-  12 车结算、独立记录展示；F1 原有文案/布局/行为保持。
-- `js/storage.js` — 新增 `ovalSelection` 与 `records.oval` 的独立校验与 `recordOvalRace`；
-  原有 `recordRace` 与 F1 记录键未改。
-- `js/renderer3d.js` — `ThreeRenderer` 支持 `{ mode, worldBuilder }`；`Renderer` 包装器分派
-  FORMULA/Oval 两个 ThreeRenderer，增加 Oval 小地图绘制、画布切换与每帧真实后视镜 pass；
-  两个 3D 场景都改用同一个月夜天空 / 霓虹光照 / 深紫雾，F1 的原自然景物设为不可见并加载 `CyberCityBuilder`，Oval 也加载同一城市生成器。
-- `js/three/cars.js`、`js/three/camera.js` — 可选的 `renderY / bankRoll` 支持；Oval 专用
-  居中构图（`ovalFraming`）。F1 的 `renderY/bankRoll` 为 0 或 undefined，相机姿态与原来相同。
-- `js/audio.js` — 删除连续风声噪声源、`windGain`/`windFilter` 及其更新逻辑；引擎合成器和事件音效保持不变。
-- `js/config.js` — FORMULA 路肩参数从 grip 0.92 / drag 0.7 / rumble 1.0 调软为 0.985 / 0.14 / 0.30；其余物理常量及赛道/辅助数据不变。
-- `scripts/serve.mjs` — 开发静态服务器对 `.html / .js / .mjs / .css / .json` 发出 `Cache-Control: no-store`（原来是 `.js/.css` 的 `max-age=300`）。同时 `index.html` 与浏览器内模块引用带 `?rev=20261230b` 版本参数，强制浏览器丢掉旧缓存；之后普通刷新即可看到最新代码。
-- `tests/simulate.mjs`、`tests/smoke.mjs` — 分别新增 7 / 37 项 Oval 检查。
-- `README.md` — 更新为双模式说明、验证与已知边界。
-- `docs/screenshots/menu-desktop.png` — 原 F1 菜单截图，现显示新的 OVAL RACING 入口。
-
-**未修改（保持原样的 FORMULA 逻辑与资源）**：`js/track.js`、`js/physics.js`、
-`js/ai.js`、`js/race.js`、`js/renderer.js`、`js/three/world.js`、`assets/`。
-**未为 Oval 调整的 F1 行为**：DRS、轮胎、驾驶辅助、8 车 AI 攻防、3D 公路场景、原菜单配置与触屏流程。
-
 ### 数据流
 
 ```text
@@ -370,81 +289,6 @@ docs/screenshots/        3D、Oval 菜单/倾斜弯道/结算截图
 - 可选的车体坡度支持只读 `car.renderY / car.bankRoll`：FORMULA 车辆没有这两个字段（或为 undefined），`RaceCarView` 与 `ChaseCamera` 走原 `ROAD_Y / y=0` 路径，所以原 F1 姿态与镜头数值不变。
 - Oval 3D 世界由 `OvalWorldBuilder` 在 `ThreeRenderer` 内一次构建：倾斜的路面/护栏/捕获网/坡面，前后直道与两处弯道看台，维修通道和 16 个车库、控制塔、记分塔、20 根灯杆与发车门架；装饰层改由共享 `CyberCityBuilder` 生成（普通塔 46 栋、20 座巨构、飞车 34 辆）。F1 原自然景物隐藏后同样挂载这套城市。Oval 主视角一次采样约 **393 draw calls / 16.2 万三角形**，F1 约 **323 / 12.2 万**；后视镜还会在同一帧追加一次约 290×112 像素的背面相机 pass。
 - 所有资源本地化；无 CDN、外部字体或图片请求。暂停时两个模式的 `dt = 0`，车辆与镜头冻结。DPR 上限 1.75，原 F1 renderer 的阴影/雾效参数保持。
-
-## 本地验证
-
-```bash
-npm test           # 32 项无头：原 25 项 F1 + 7 项 Oval
-npm run test:e2e   # 129 项真实浏览器：原 92 项 + 37 项 Oval
-```
-
-端到端测试默认寻找已安装的 Edge / Chrome，也可用 `BROWSER_PATH` 指定：
-
-```bash
-BROWSER_PATH="/path/to/chrome" npm run test:e2e
-```
-
-本机最近一次运行（Windows，Edge headless，1440×900）：
-
-- 无头模拟：**32 / 32** 通过（FORMULA 原 25 项 + Oval 几何、12 车/8 队、8 圈集团完赛、
-  尾流蓄能 → Shift 消耗能量并加速、人类按 A/D 选线（不被拉回）、尾流/抽头增速/侧风减速、自动转向与 A/D 变道、
-  三档 AI 5 圈完赛，共 7 项）。
-- 真实浏览器：**129 / 129** 通过；F1 Three.js 循环与带后视镜的 Oval 12 车循环在 1440×900
-  无头 Edge 下均约 **60 fps**（帧率随机器负载有浮动）；零控制台错误、零外部请求、零失败资源。
-- 原 92 项 F1 检查全部保留并通过：菜单、设置、辅助、键盘、暂停、复位、重开、退出、8 车 3D 姿态、
-  追尾镜头惯性、DRS 襟翼、完整完赛/结算/记录/清除、移动端触屏与横屏菜单。
-- 两个模式的 3D 场景检查都断言：20 个巨构全部生成、普通塔 ≤70 栋、最小普通塔赛道净空 ≥40 m（实测 F1 44.1 m / Oval 42.9 m）、共享霓虹网格/塔身/圣所/招牌与飞车存在；F1 的原乡村地形、树木、湖和山体 `visible=false` 且仍保留底层对象。
-- F1 菜单检查同时确认了 hero 长段、玩法块、难度/辅助/轮胎提示和底部键位已移除，且无横向溢出；双菜单切换按钮在桌面同为 182×36、位置误差 <1 px。
-- Oval 新增 37 项浏览器检查覆盖：F1 菜单入口、精简 Oval 菜单（删除重复的长段说明、规则条和底部重复键位）并验证往返切换按钮同槽位、内/外环水平居中、默认/修改/持久化的
-  Rookie→Pro 与 8→5 圈、倒计时标题、12 车 OvalRace 与专属 WebGL 画布、DRAFT 卡与隐藏的 F1 控件、
-  W 自动跟线、A/D 选线与反转、尾流蓄满 READY、真实 Shift 键触发抽头且不改变人类选线、抽头中 D 拉出不被回正、后排后视镜相机 pass、Oval 相机居中、暂停/退出、
-  离开 Oval 回 Oval 菜单、Oval 约 60 fps、斜坡上的车体高度/倾斜与相机抬升、12 行结算、
-  独立 `records.oval` 与 `pro-5` 最佳赛时、F1 记录仍为 0，以及切回 FORMULA 后重新启动 8 车 F1。
-- 测试还断言了模式隔离：Oval 完赛后 `save.records.races === 0 && save.records.bestLap === null`，
-  Oval 记录仅在 `records.oval`；再切回 FORMULA 时 `renderer.mode === 'formula'`、`#threeCanvas`
-  可见、`#ovalCanvas` 隐藏，启动的 Race 构造器为 `Race` 且仍为 8 车。
-- 最近一次夜城场景统计（1440×900 无头 Edge）：F1 主视角约 323 draw calls / 12.2 万三角形；Oval 约 393 / 16.2 万。两边都保持约 60 fps；普通塔与霓虹盒体用 InstancedMesh，20 座巨构则保留独立几何与材质；构建两个共享城市的程序化阶段合计约 0.1 s。
-
-### 测试/调试入口
-
-- `?autopilot=1`：AI 代驾玩家车（仅测试入口），F1 流程继续使用。
-- `?mode=oval` 或 `?oval=1`：直接进入 Oval 菜单；组合 `&autostart=1&autopilot=1` 可自动跑
-  一场 Oval（默认的 8 圈 Rookie）。`window.__formula` 增加 `activeMode / ovalTrack /
-  startOvalRace / enterOvalMenu / enterFormulaMenu` 等只读或测试方法。
-- `window.__formula.renderer.three.getDebugState()` 读 F1 3D 数据；
-  `window.__formula.renderer.oval.getDebugState()` 读 Oval 3D 数据（`worldKind: 'oval'`、
-  `surfaceY`、`bankRoll`、`rootTiltX`、`cameraPosition`、`count`、`info`）。
-
-## 已知问题与边界
-
-- **桌面键盘优先**：Oval 按桌面键盘重新设计（W/S/A/D/Shift），并保留鼠标/键盘焦点与原有触屏
-  输入；没有为 Oval 做独立的手机端像素调整、低端画质档或手机端验收承诺。原 FORMULA 的触屏
-  与移动端回归仍通过。
-- **Oval 是街机化集团竞速，不是 NASCAR 模拟器**：自动转向只需选线，不模拟前轮直接操控；没有
-  进站、燃油、黄旗、阶段积分或损伤系统；没有轮胎磨损（DRAFT 卡替代了 FORMULA 的轮胎卡）。
-  Oval 车手复用共享低多边形方程式车体模型，NASCAR 启发的是高速椭圆、集团尾流与抽头玩法。
-- **Oval 物理边界**：Oval 使用专用的车道辅助 + 纵向/弯道擦速模型，不调用 F1 的 `stepVehicle`
-  或 `Track` 碰撞；它复用了 `createCar` 数据与 `gearInfo`，不是原 F1 轮胎/物理的延伸。F1 的
-  120 Hz 物理完全没有被这条路径影响。
-- **AI 集团追赶**：为了让 12 车保持密集编队，AI 在落后领头车 12–57 m 时最多获得 28% 的
-  引擎加速（线性 ramp）。人类玩家不会获得这个补偿。这是有意保留的街机化取舍；不同难度下
-  集团松紧和最终名次会有差异，默认 Rookie 的回归门槛为平均头尾差 <150 m。
-- **Oval 碰撞**：所有车之间都进行碰撞分离；侧风/尾流可叠加，但集团内接触较多且提示做了节流。
-  这不是事故/损坏模型，碰撞的横向推力和按时间结算的速度损失都刻意调小：不会把前车弹开，也不会把贴上来进攻的后车甩回去；不会触发黄旗或退赛。
-- **相机与阴影（原 F1）**：只有一种第三人称追尾机位，没有座舱/T-Cam/回放；阴影贴图 1024²，
-  树木、山体不投影。Oval 复用同一追尾镜头与阴影设置，并额外读取坡度高度。
-- **赛道高程**：FORMULA 的赛道仍为平面环线（无立体交叉）；Oval 才具有真实的 24° 倾斜路面、
-  车体侧倾与随高度抬升的追尾相机。
-- **菜单插画与小地图**：FORMULA 菜单仍用原 2D 背景和小地图绘制；Oval 菜单是 CSS 椭圆图案，
-  Oval 小地图由新包装器直接绘制椭圆、坡段与 12 车。两者都不属于可交互的赛道地图控件。
-- **WebGL2 / 资源**：Oval 额外创建第二个 `ThreeRenderer` 与一次性静态世界（约 6 万三角形），会
-  增加内存占用和首次进入 Oval 菜单的构建时间；浏览器仍需 WebGL2，失败时显示原 fatal 提示，
-  不会自动回退 2D 比赛。Three.js 构建约 2.2 MB 未压缩。
-- **F1 原有设计沿用**：F1 AI 仍走受约束的路径模型，并通过 `onlyWithPlayer` 跳过 AI-AI
-  碰撞，以避免包夹卡死；这是上一版既有的取舍，本次未改。Oval 的 AI 碰撞模型是独立的。
-- **未在原生物理硬件上做帧率矩阵**：只给出本机无头 Edge 的测量；低端设备可能达不到 60 fps。
-  1440×900 下 F1 和 Oval 都测得约 60 fps，但 Oval 双 WebGL context 的内存成本尚未在低端
-  集显上实测。
 
 ## 素材与许可
 
