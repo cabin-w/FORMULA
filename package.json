@@ -1,0 +1,19 @@
+{
+  "name": "formula-racing",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "FORMULA — a low-poly 3D formula racing game powered by Three.js and the original 2D race simulation: slipstream, DRS, AI racecraft and driving assists.",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node tests/simulate.mjs",
+    "test:e2e": "node tests/smoke.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1"
+  },
+  "dependencies": {
+    "three": "^0.188.0"
+  }
+}
