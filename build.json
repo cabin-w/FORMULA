@@ -1,0 +1,15 @@
+{
+  "name": "formula-racing",
+  "version": "2.0.0",
+  "builtAt": "2026-12-30T23:36:31.168Z",
+  "entries": [
+    "index.html",
+    "css",
+    "js",
+    "vendor",
+    "assets",
+    ".nojekyll"
+  ],
+  "files": 45,
+  "bytes": 3112211
+}
